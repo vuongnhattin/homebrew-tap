@@ -3,7 +3,6 @@ class MruTabs < Formula
   homepage "https://github.com/vuongnhattin/mru-tabs"
   head "https://github.com/vuongnhattin/mru-tabs.git", branch: "main"
 
-  depends_on :macos
   depends_on macos: :ventura
 
   def install
