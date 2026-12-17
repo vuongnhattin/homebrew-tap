@@ -1,6 +1,6 @@
 cask "mru-tabs" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "e7c65276317aeef1f4ae2884b0bf7622739979978ef35fbb1e57016bfe5b1e26"
 
   url "https://github.com/vuongnhattin/mru-tabs/releases/download/v#{version}/MRUTabs-#{version}.zip"
   name "MRU Tabs"
